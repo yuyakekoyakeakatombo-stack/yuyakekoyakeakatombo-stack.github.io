@@ -122,9 +122,9 @@ section{padding:clamp(72px,12vw,128px) 0}
 .kind{margin:2px 0 0; font-family:var(--latin); font-size:11.5px; letter-spacing:.18em; color:var(--ink3); text-transform:uppercase}
 .app-body .desc{margin:16px 0 18px; color:var(--ink2); font-size:14.5px; line-height:1.95; text-wrap:pretty}
 .status{display:inline-flex; align-items:center; gap:8px; font-size:12.5px; color:var(--ink2); margin:0 0 18px}
-.status::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--ink3)}
+.status::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--spark); box-shadow:0 0 0 4px var(--glow)}
 .status.live::before{background:#4fa36a; box-shadow:0 0 0 4px rgba(79,163,106,.15)}
-.status.dev::before{background:var(--spark); box-shadow:0 0 0 4px var(--glow)}
+.status.dev::before{background:var(--ink3); box-shadow:none}
 .stage.solo img{left:50%; top:50%; width:74%; translate:-50% -50%; border-radius:0; box-shadow:none}
 .app:hover .stage.solo img{transform:translateY(-4px)}
 .app-links{margin:auto 0 0; padding:16px 0 0; border-top:1px solid var(--rule); list-style:none;
@@ -334,11 +334,12 @@ br.sp{display:none}
             <img src="lun-lun/img/icon.jpg" alt="" width="56" height="56">
             <div><h3><a class="app-name" href="lun-lun/">Lun-Lun</a></h3><p class="kind" lang="en">Places to go, memories to keep.</p></div>
           </div>
-          <p class="catch"><span class="ph">行きたい場所と、</span><span class="ph">思い出の帳面。</span></p>
-          <p class="desc">行きたい場所を書きとめて、予定にして、行ったあとは写真と一緒に思い出として残す。「これから」と「これまで」が、ひとつの帳面につながります。</p>
-          <p class="status">近日公開</p>
+          <p class="catch"><span class="ph">行きたい場所と、</span><span class="ph">思い出を一冊に。</span></p>
+          <p class="desc">行きたい場所を書きとめて、予定にして、行ったあとは写真と一緒に思い出として残す。「これから」と「これまで」が、一冊につながります。</p>
+          <p class="status live">App Store で配信中</p>
           <ul class="app-links">
             <li><a class="more" href="lun-lun/">詳しく見る</a></li>
+            <li><a href="https://apps.apple.com/jp/app/id6824521345">App Store</a></li>
             <li><a href="lun-lun/support.html">サポート</a></li>
           </ul>
         </div>

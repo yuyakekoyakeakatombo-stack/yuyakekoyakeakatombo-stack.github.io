@@ -75,9 +75,17 @@ a:focus-visible{outline:2px solid var(--shu); outline-offset:3px; border-radius:
 .hero .intro{margin:18px 0 0; color:var(--ink2); line-height:2.1}
 .badge{display:inline-block; margin-top:28px; padding:9px 26px; border-radius:99px; border:1.5px solid var(--shu);
   color:var(--shu); font-weight:700; font-size:14px; letter-spacing:.14em}
+a.badge{background:var(--shu); color:#fff; text-decoration:none}
+a.badge:hover{filter:brightness(1.06)}
 .icon{width:72px; height:72px; border-radius:17px; display:block; margin:0 auto 22px; box-shadow:0 0 0 1px var(--line)}
 @media (min-width:860px){ .icon{margin-left:0} }
 .langs{margin-top:16px; font-size:13px}
+
+/* スクリーンショット（App Store と同じ、水彩の絵の上に見出しのある版）。横に流して見る */
+.shots{display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; margin:8px -16px 0; padding:6px 16px 18px; scroll-padding-inline:16px; scrollbar-width:thin}
+.shots figure{margin:0; flex:none; width:min(46vw,200px); scroll-snap-align:start}
+.shots img{display:block; width:100%; height:auto; aspect-ratio:600/1304; border-radius:16px; box-shadow:0 0 0 1px var(--line)}
+.en .shots{margin-bottom:28px}
 
 /* ── 本文 ── */
 .spot{display:block; width:min(52vw,210px); height:auto; margin:72px auto 8px}
