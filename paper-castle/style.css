@@ -1,0 +1,73 @@
+/* Paper Castle — 紹介・サポート・プライバシーポリシー共通
+   アプリのタイトル画面の空と同じ、上は生成り・下は朝やけの桃色。墨の字、見出しは明朝。差し色は葡萄色（2026-12-11 ユーザー決定 B） */
+*{box-sizing:border-box}
+:root{
+  --bg:#f3dcd3;
+  --body-bg:linear-gradient(180deg,#f8f0e7 0%,#f5e4da 45%,#efcdc6 80%,#e8b9b4 100%) fixed;
+  --panel:rgba(255,255,255,.45);
+  --ink:#555b6c;
+  --ink2:rgba(85,91,108,.74);
+  --ink3:rgba(85,91,108,.52);
+  --line:rgba(110,80,100,.16);
+  --accent:#9a5470;
+  --badge-line:rgba(154,84,112,.4);
+  --icon-shadow:0 14px 36px rgba(150,80,90,.22);
+  --head-font:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+  --h1-weight:400;
+  --h2-weight:400;
+  color-scheme:light;
+}
+html{-webkit-text-size-adjust:100%; background:#f8f0e7}
+body{margin:0; min-height:100vh; color:var(--ink); background:var(--body-bg);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  font-size:15px; line-height:2; letter-spacing:.03em}
+.wrap{max-width:680px; margin:0 auto; padding:0 16px 72px}
+.top{display:flex; flex-wrap:wrap; gap:6px 18px; padding:16px 0 0; font-size:12px; letter-spacing:.14em; color:var(--ink2)}
+.top a{color:var(--ink2); text-decoration:none}
+.top a:hover{color:var(--ink)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:4px}
+
+/* ── ヒーロー ── */
+.hero{text-align:center; padding:64px 0 30px}
+.icon-wrap{position:relative; width:108px; margin:0 auto 30px}
+.icon{position:relative; display:block; width:108px; height:108px; border-radius:25px; box-shadow:var(--icon-shadow)}
+h1{font-family:var(--head-font); font-weight:var(--h1-weight); font-size:clamp(32px,9vw,44px); letter-spacing:.12em; line-height:1.2; margin:0}
+.hero .sub{margin:12px 0 0; color:var(--ink2); font-size:15px; letter-spacing:.1em}
+.badge{display:inline-block; margin-top:26px; padding:8px 26px; border-radius:99px; border:1px solid var(--badge-line);
+  color:var(--accent); font-size:14px; letter-spacing:.14em}
+.langs{margin-top:16px; font-size:13px}
+
+/* ── 本文 ── */
+.ph{display:inline-block}
+/* 紹介文と特長（説明文が届いたら使う。ほかのアプリと同じ形） */
+.story{margin:34px 0 10px; text-align:center; font-size:16px; line-height:2.25; color:var(--ink)}
+.story p{margin:0 0 6px}
+@media (max-width:599px){ .story{text-align:left; font-size:15.5px; line-height:2.1} .story p{margin:0 0 10px} }
+.features{list-style:none; padding:0; margin:30px auto 0; max-width:440px}
+.features li{position:relative; padding:12px 0 12px 24px; border-bottom:1px solid var(--line); margin:0}
+.features li:last-child{border-bottom:0}
+.features li::before{content:""; position:absolute; left:4px; top:50%; width:6px; height:6px; translate:0 -50%; border-radius:50%; background:var(--accent)}
+h2{font-family:var(--head-font); font-weight:var(--h2-weight); font-size:17px; letter-spacing:.1em; margin:46px 0 12px; display:flex; align-items:center; gap:12px; text-wrap:balance}
+h2::after{content:""; flex:1; height:1px; background:linear-gradient(90deg,var(--line),transparent)}
+h3{font-weight:600; font-size:15px; margin:26px 0 6px}
+p, ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin:3px 0}
+li::marker{color:var(--accent)}
+.card{padding:18px 20px; margin:14px 0; border-radius:16px; border:1px solid var(--line); background:var(--panel)}
+.card > :last-child{margin-bottom:0}
+.q{font-weight:600; margin:0 0 4px}
+.card p{color:var(--ink2)}
+.meta{color:var(--ink2); font-size:13px}
+.center{text-align:center}
+.links{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; list-style:none; padding:0; margin:18px 0 0}
+.links a{display:inline-block; padding:6px 18px; border-radius:99px; border:1px solid var(--line); background:var(--panel); color:var(--ink); text-decoration:none; font-size:14px}
+.links a:hover{border-color:var(--accent)}
+.contact{padding:16px 20px; border-radius:14px; border:1px solid var(--line); background:var(--panel)}
+hr{border:0; height:1px; background:var(--line); margin:60px 0 0}
+.page-title{padding:44px 0 8px; text-align:center}
+.page-title h1{font-size:clamp(24px,6.5vw,30px); letter-spacing:.14em}
+.page-title p{color:var(--ink3); margin:8px 0 0; font-size:12.5px; letter-spacing:.2em}
+footer{margin-top:56px; text-align:center; font-size:12px; color:var(--ink3); line-height:2}
+footer a{color:var(--ink3)}
