@@ -64,6 +64,8 @@ li::marker{color:var(--accent)}
 .card > :last-child{margin-bottom:0}
 .q{font-weight:600; margin:0 0 4px}
 .card p{color:var(--ink2)}
+/* 紹介ページのカードの字は本文と同じ濃さ（明るさの比 4.5 以上） */
+.intro .card p, .intro .card ul{color:var(--ink)}
 .meta{color:var(--ink2); font-size:13px}
 .center{text-align:center}
 .links{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; list-style:none; padding:0; margin:18px 0 0}
