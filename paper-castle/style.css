@@ -44,7 +44,7 @@ h1{font-family:var(--head-font); font-weight:var(--h1-weight); font-size:clamp(3
 .lead{margin:36px 0 14px; text-align:center; font-family:var(--head-font); font-size:17px; line-height:2.1; letter-spacing:.08em; color:var(--ink)}
 .lead-en{font-family:var(--head-font); font-size:16px; letter-spacing:.03em; color:var(--ink)}
 .card h3{margin-top:0; font-family:var(--head-font); font-weight:600; letter-spacing:.06em}
-.card ul{margin:0; color:var(--ink2)}
+.card ul{margin:0; color:var(--ink)}
 /* 紹介文と特長（説明文が届いたら使う。ほかのアプリと同じ形） */
 .story{margin:34px 0 10px; text-align:center; font-size:16px; line-height:2.25; color:var(--ink)}
 .story p{margin:0 0 6px}
@@ -63,9 +63,8 @@ li::marker{color:var(--accent)}
 .card{padding:18px 20px; margin:14px 0; border-radius:16px; border:1px solid var(--line); background:var(--panel)}
 .card > :last-child{margin-bottom:0}
 .q{font-weight:600; margin:0 0 4px}
-.card p{color:var(--ink2)}
-/* 紹介ページのカードの字は本文と同じ濃さ（明るさの比 4.5 以上） */
-.intro .card p, .intro .card ul{color:var(--ink)}
+/* カードの字は本文と同じ濃さ（明るさの比 4.5 以上） */
+.card p{color:var(--ink)}
 .meta{color:var(--ink2); font-size:13px}
 .center{text-align:center}
 .links{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; list-style:none; padding:0; margin:18px 0 0}
